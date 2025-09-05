@@ -1,0 +1,59 @@
+{
+  "notes": [
+    {
+      "id": 1,
+      "content": "custom-hooks are awesome!"
+    },
+    {
+      "id": 2,
+      "content": "best feature ever <3"
+    },
+    {
+      "content": "cdscdscdsdsc",
+      "id": 3
+    },
+    {
+      "content": "wqdw",
+      "id": 4
+    },
+    {
+      "content": "erefre",
+      "id": 5
+    },
+    {
+      "content": "erefre",
+      "id": 6
+    },
+    {
+      "content": "erefre",
+      "id": 7
+    }
+  ],
+  "persons": [
+    {
+      "id": 1,
+      "name": "mluukkai",
+      "number": "040-5483923"
+    },
+    {
+      "id": 2,
+      "name": "hellas",
+      "number": "012-123123"
+    },
+    {
+      "name": "rr344",
+      "number": "3334544343",
+      "id": 3
+    },
+    {
+      "name": "rr344",
+      "number": "3334544343",
+      "id": 4
+    },
+    {
+      "name": "rr344",
+      "number": "3334544343",
+      "id": 5
+    }
+  ]
+}
